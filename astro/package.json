@@ -38,7 +38,7 @@
     "limax": "4.1.0",
     "lodash.merge": "^4.6.2",
     "markdown-it": "^14.3.3",
-    "npm": "^11.17.0",
+    "npm": "^11.21.3",
     "photoswipe": "^5.4.4",
     "playwright": "^1.65.1",
     "rehype-external-links": "^3.0.0",
